@@ -4,31 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Disciplinas e Laboratório LIAC do Prof. Me. Juvenal Silva Neto, da Universidade do Estado de Mato Grosso.">
-  <meta name="theme-color" content="#1e4d38">
+  <meta name="theme-color" content="#ffffff">
   <title>Prof. Juvenal Silva Neto · Disciplinas</title>
   <style>
-    :root{color-scheme:light dark;--bg:#f7f7f2;--surface:#fff;--text:#1c1c1a;--muted:#5a5a54;--border:#e2e1d8;--brand:#1e4d38;--icon:#286345;--soft:#e8f2ec;--gold:#d99e17;font:16px/1.5 system-ui,"Segoe UI",sans-serif}
-    *{box-sizing:border-box}body{margin:0;min-height:100svh;background:var(--bg);color:var(--text)}
+    /* Paleta da logo do LIAC: azul-marinho #03214c, azul-petróleo #016283, turquesa #01a09e, verde #37d781 */
+    :root{color-scheme:light dark;--bg:#fff;--bg-alt:#f6f8fb;--surface:#fff;--text:#16243b;--heading:#03214c;--muted:#5b6a80;--border:#e3e8ef;--border-strong:#cdd5e0;--accent:#016283;--soft:#eaf4f6;--focus:#01a09e;--signature:linear-gradient(90deg,#016283 0%,#01a09e 55%,#37d781 100%);--shadow:0 10px 30px -12px #03214c2e;--hero-bg:radial-gradient(40% 70% at 86% 10%,#01a09e47 0%,transparent 70%),radial-gradient(30% 50% at 62% 70%,#37d78130 0%,transparent 72%),radial-gradient(45% 75% at 8% 0%,#0162833d 0%,transparent 70%),linear-gradient(180deg,#e9f2f7 0%,#f3f8fa 65%,#fff 100%);--hero-dots:#03214c1a;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}body{margin:0;min-height:100svh;overflow-x:hidden;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    body::before{content:"";display:block;height:3px;background:var(--signature)}
     .skip{position:absolute;top:-100px;left:16px;padding:12px;background:var(--surface);color:var(--text);z-index:20}.skip:focus{top:8px}
-    a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
-    .site-header{background:var(--brand);border-bottom:3px solid var(--gold);padding:16px 24px;color:#fdfdfa}.brand{display:block;max-width:1040px;margin:auto;font-weight:700;font-size:.95rem}
-    main{max-width:1088px;margin:auto;padding:0 24px 64px}
-    .profile{margin:0 -24px 48px;padding:40px 24px;background:var(--brand);color:#fdfdfa;text-align:center;border-radius:0 0 24px 24px}
-    .photo{display:block;width:180px;height:180px;margin:0 auto 16px;border-radius:50%}
-    .profile h1{font-size:clamp(1.5rem,3vw,1.85rem);line-height:1.25;margin:0 0 8px}.role{font-size:.95rem;opacity:.9;margin:0 0 24px}
-    .contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.contact-links a{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;min-height:44px;border:1px solid #ffffff60;border-radius:999px;color:#fdfdfa;text-decoration:none;font-size:.85rem}.contact-links a:hover{border-color:var(--gold);background:#ffffff10}.contact-links svg{width:16px;height:16px;flex-shrink:0}
-    h2{font-size:1.3rem;margin:0 0 24px;font-weight:650}.disciplines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}.disciplines li{min-width:0;scroll-margin-top:24px}
-    .discipline-card{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:22px;height:100%;min-height:234px;padding:32px 22px;background:var(--surface);border:1px solid var(--border);border-radius:16px;text-align:center;text-decoration:none;color:var(--text)}
-    .discipline-icon{display:grid;place-items:center;width:80px;height:80px;border-radius:24px;background:var(--soft);color:var(--icon);flex-shrink:0}.discipline-icon svg{width:48px;height:48px}.discipline-name{display:block;max-width:260px;font-size:1.05rem;font-weight:650;line-height:1.4;text-wrap:balance}
-    a.discipline-card:hover{border-color:var(--icon);box-shadow:0 4px 20px #173f3210}
-    .section-block{margin-top:56px}.section-intro{margin:-12px 0 24px;color:var(--muted);font-size:.95rem}.discipline-hint{display:block;margin-top:-14px;color:var(--muted);font-size:.85rem}
+    a:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+    .site-header{border-bottom:1px solid var(--border);padding:20px 24px;background:var(--bg)}.brand{display:block;max-width:1040px;margin:auto;font-weight:650;font-size:.95rem;color:var(--heading);letter-spacing:-.01em}
+    main{max-width:1088px;margin:auto;padding:0 24px 80px}
+    .profile{position:relative;isolation:isolate;margin:0 calc(50% - 50vw) 64px;padding:64px 24px 72px;text-align:center;background:var(--hero-bg)}.profile::after{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(var(--hero-dots) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}.contact-links a{backdrop-filter:blur(6px)}
+    .photo{display:block;width:176px;height:176px;margin:0 auto 22px;border-radius:50%;box-shadow:0 18px 40px -18px #03214c66}
+    .profile h1{font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.2;margin:0 0 8px;color:var(--heading);font-weight:700;letter-spacing:-.025em}.role{font-size:1rem;color:var(--muted);margin:0 0 28px}
+    .contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.contact-links a{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;min-height:44px;border:1px solid var(--border-strong);border-radius:999px;color:var(--heading);text-decoration:none;font-size:.88rem;font-weight:500;background:color-mix(in srgb,var(--surface) 75%,transparent);transition:border-color .2s,color .2s}.contact-links a:hover{border-color:var(--accent);color:var(--accent)}.contact-links svg{width:16px;height:16px;flex-shrink:0}
+    h2{display:flex;align-items:center;gap:12px;font-size:1.35rem;margin:0 0 28px;font-weight:650;color:var(--heading);letter-spacing:-.015em}h2::before{content:"";width:28px;height:3px;border-radius:3px;background:var(--signature)}
+    .disciplines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}.disciplines li{min-width:0;scroll-margin-top:24px}
+    .discipline-card{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:22px;height:100%;min-height:234px;padding:34px 22px;background:var(--surface);border:1px solid var(--border);border-radius:16px;text-align:center;text-decoration:none;color:var(--text);box-shadow:0 1px 2px #03214c0d;transition:border-color .2s,box-shadow .2s,transform .2s}
+    .discipline-icon{display:grid;place-items:center;width:80px;height:80px;border-radius:22px;background:var(--soft);color:var(--accent);flex-shrink:0}.discipline-icon svg{width:44px;height:44px}.discipline-name{display:block;max-width:260px;font-size:1.05rem;font-weight:600;line-height:1.4;color:var(--heading);text-wrap:balance}
+    a.discipline-card:hover{border-color:var(--border-strong);box-shadow:var(--shadow);transform:translateY(-3px)}
+    .section-block{margin-top:72px}.section-intro{margin:-14px 0 28px;color:var(--muted);font-size:.95rem}.discipline-hint{display:block;margin-top:-14px;color:var(--muted);font-size:.85rem}
     .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-    .site-footer{text-align:center;border-top:1px solid var(--border);padding:24px;color:var(--muted);font-size:.8rem}.site-footer p{margin:0}.site-footer a{color:inherit;text-underline-offset:3px}
-    @media(prefers-color-scheme:dark){:root{--bg:#14231b;--surface:#1b2e23;--text:#f2f1ea;--muted:#b2bcb5;--border:#36513f;--brand:#16301f;--icon:#83d4a8;--soft:#244834;--gold:#f0c04a}}
+    .site-footer{text-align:center;border-top:1px solid var(--border);background:var(--bg-alt);padding:28px 24px;color:var(--muted);font-size:.82rem}.site-footer p{margin:0}.site-footer a{color:inherit;text-underline-offset:3px}
+    @media(prefers-color-scheme:dark){:root{--bg:#0a1628;--bg-alt:#0d1b31;--surface:#10213b;--text:#e6edf6;--heading:#fff;--muted:#a3b2c7;--border:#1f3454;--border-strong:#2d4670;--accent:#5fd0d6;--soft:#133047;--focus:#5fd0d6;--shadow:0 10px 30px -12px #0009;--hero-bg:radial-gradient(40% 70% at 86% 10%,#01a09e40 0%,transparent 70%),radial-gradient(30% 50% at 62% 70%,#37d78122 0%,transparent 72%),radial-gradient(45% 75% at 8% 0%,#0162835c 0%,transparent 70%),linear-gradient(180deg,#0c2140 0%,#0b1a31 65%,#0a1628 100%);--hero-dots:#ffffff12}.discipline-card{box-shadow:none}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
     @media(max-width:760px){.disciplines{grid-template-columns:repeat(2,minmax(0,1fr))}.discipline-card{min-height:220px;padding:28px 18px}}
-    @media(max-width:440px){.photo{width:150px;height:150px}main{padding:0 16px 40px}.site-header{padding:14px 16px}.profile{margin:0 -16px 32px;padding:32px 16px}.disciplines{gap:12px}.discipline-card{min-height:218px;padding:24px 12px;gap:18px}.discipline-icon{width:68px;height:68px;border-radius:20px}.discipline-icon svg{width:40px;height:40px}.discipline-name{font-size:.92rem}.contact-links{gap:8px}.contact-links a{font-size:.8rem}}
+    @media(max-width:440px){.photo{width:148px;height:148px}main{padding:0 16px 48px}.site-header{padding:16px}.profile{margin-bottom:40px;padding:44px 16px 48px}.disciplines{gap:12px}.discipline-card{min-height:218px;padding:24px 12px;gap:18px}.discipline-icon{width:68px;height:68px;border-radius:20px}.discipline-icon svg{width:38px;height:38px}.discipline-name{font-size:.92rem}.contact-links{gap:8px}.contact-links a{font-size:.8rem}}
     @media(max-width:340px){.disciplines{grid-template-columns:1fr}.discipline-card{min-height:190px}}
-    @media print{.site-header,.contact-links,.skip{display:none}.profile{background:white;color:black;padding:24px}.photo{width:120px;height:120px}.disciplines{grid-template-columns:repeat(3,1fr)}.discipline-card{break-inside:avoid;color:black;background:white}.discipline-icon{color:#1e4d38}.site-footer{margin-top:20px}}
+    @media print{body::before,.site-header,.contact-links,.skip{display:none}.profile{padding:24px}.photo{width:120px;height:120px}.disciplines{grid-template-columns:repeat(3,1fr)}.discipline-card{break-inside:avoid;color:black;background:white;box-shadow:none}.site-footer{margin-top:20px}}
   </style>
 </head>
 <body>
