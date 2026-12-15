@@ -1,0 +1,82 @@
+[
+  {
+    "aula": 1,
+    "arquivo": "pdfs/aula01.pdf",
+    "capa": "capas/aula01.webp",
+    "original": "aula1-Empreendedorismo_em_TI.pptx",
+    "paginas": 17,
+    "bytes": 1064520
+  },
+  {
+    "aula": 2,
+    "arquivo": "pdfs/aula02.pdf",
+    "capa": "capas/aula02.webp",
+    "original": "aula2-Plano_de_Negócios_em_TI.pptx",
+    "paginas": 18,
+    "bytes": 1086558
+  },
+  {
+    "aula": 3,
+    "arquivo": "pdfs/aula03.pdf",
+    "capa": "capas/aula03.webp",
+    "original": "aula3-Marketing_e_Competitividade.pptx",
+    "paginas": 21,
+    "bytes": 1276519
+  },
+  {
+    "aula": 4,
+    "arquivo": "pdfs/aula04.pdf",
+    "capa": "capas/aula04.webp",
+    "original": "aula4-Viabilidade_Financeira_e_Captação_de_Recursos.pptx",
+    "paginas": 19,
+    "bytes": 1131992
+  },
+  {
+    "aula": 5,
+    "arquivo": "pdfs/aula05.pdf",
+    "capa": "capas/aula05.webp",
+    "original": "aula5-Governança_em_TI_e_Propriedade_Intelectual.pptx",
+    "paginas": 18,
+    "bytes": 1413041
+  },
+  {
+    "aula": 6,
+    "arquivo": "pdfs/aula06.pdf",
+    "capa": "capas/aula06.webp",
+    "original": "aula6-Gestão_e_Qualidade_em_TI.pptx",
+    "paginas": 17,
+    "bytes": 1179528
+  },
+  {
+    "aula": 7,
+    "arquivo": "pdfs/aula07.pdf",
+    "capa": "capas/aula07.webp",
+    "original": "aula7-Técnicas_de_Negociação_em_TI.pptx",
+    "paginas": 19,
+    "bytes": 1079246
+  },
+  {
+    "aula": 8,
+    "arquivo": "pdfs/aula08.pdf",
+    "capa": "capas/aula08.webp",
+    "original": "aula8-Governança_Corporativa_e_de_TI.pptx",
+    "paginas": 19,
+    "bytes": 1320656
+  },
+  {
+    "aula": 9,
+    "arquivo": "pdfs/aula09.pdf",
+    "capa": "capas/aula09.webp",
+    "original": "aula9-Governança_de_TI_com_COBIT_5.pptx",
+    "paginas": 22,
+    "bytes": 1647710
+  },
+  {
+    "aula": 10,
+    "arquivo": "pdfs/aula10.pdf",
+    "capa": "capas/aula10.webp",
+    "original": "aula10-Fundamentos_da_ITIL_V3.pptx",
+    "paginas": 20,
+    "bytes": 1292673
+  }
+]

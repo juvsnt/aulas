@@ -28,6 +28,8 @@ on:
       - "so/index.html"
       - "aoc/index.html"
       - "sd/index.html"
+      - "gti/index.html"
+      - "gti/materiais/**"
       - "pages/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
@@ -81,7 +83,7 @@ jobs:
       # Aulas em HTML estatico (sem build) sao copiadas direto da pasta.
       - name: Assemble Pages site
         run: |
-          mkdir -p _site/aoc _site/so _site/sd
+          mkdir -p _site/aoc _site/so _site/sd _site/gti
           cp pages/index.html _site/index.html
           cp pages/disciplinas.css _site/disciplinas.css
           cp -r pages/liac _site/liac
@@ -89,6 +91,10 @@ jobs:
           cp so/index.html _site/so/index.html
           cp aoc/index.html _site/aoc/index.html
           cp sd/index.html _site/sd/index.html
+          # GTI: somente a página e os slides; planos, prompts e fontes ficam locais.
+          cp gti/index.html _site/gti/index.html
+          cp -r gti/materiais _site/gti/materiais
+          rm -f _site/gti/materiais/README.md
           cp -r so/quiz-threads _site/so/quiz-threads
           cp -r aoc/arqxorg/dist _site/aoc/arqxorg
           cp -r aoc/aoc_mips-mars/dist _site/aoc/aoc_mips-mars
