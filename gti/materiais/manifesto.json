@@ -78,5 +78,29 @@
     "original": "aula10-Fundamentos_da_ITIL_V3.pptx",
     "paginas": 20,
     "bytes": 1292673
+  },
+  {
+    "aula": 11,
+    "arquivo": "pdfs/aula11.pdf",
+    "capa": "capas/aula11.webp",
+    "original": "aula11-Ciclo_de_Vida_do_Serviço_na_ITIL_V3.pptx",
+    "paginas": 20,
+    "bytes": 1491790
+  },
+  {
+    "aula": 12,
+    "arquivo": "pdfs/aula12.pdf",
+    "capa": "capas/aula12.webp",
+    "original": "aula12-Gestão_de_Projetos_e_Operações_em_TI.pptx",
+    "paginas": 20,
+    "bytes": 1280831
+  },
+  {
+    "aula": 13,
+    "arquivo": "pdfs/aula13.pdf",
+    "capa": "capas/aula13.webp",
+    "original": "aula13-Planejamento_de_Projetos_Tradicional_e_Ágil.pptx",
+    "paginas": 25,
+    "bytes": 1671205
   }
 ]
